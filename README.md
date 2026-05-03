@@ -8,7 +8,7 @@ A full-stack Django project built as a 7-phase teaching project for 3rd year B.T
 ## Quick Start
 
 ```bash
-# 1. Create and activate virtual environment
+# 1. Create and activate virtual env
 python -m venv venv
 source venv/bin/activate        # Mac/Linux
 venv\Scripts\activate           # Windows
@@ -32,10 +32,10 @@ Open http://127.0.0.1:8000
 ## Rebranding for a different college
 
 ```bash
-python rebrand.py "Your College Name" "YCN"
+python rebrand.py "Babu Banarasi Das University" "YCN"
 ```
 
-## Deploy to Render
+## Deploy on Render
 
 1. Push to GitHub
 2. Go to render.com → New Web Service → connect repo
